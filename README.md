@@ -1,30 +1,29 @@
-My HTML Project
+# 🌐 My HTML Project
 
-About Project
+Welcome to my first web development project!
 
-This is my first HTML project. I created this project to practice and improve my web development skills.
+## 👨‍💻 About Me
+Hi, I'm Ayush Dubey, a B.Tech CSE (AI & ML) student.
 
-Technologies Used
-
+## 🚀 Technologies Used
 - HTML5
+- CSS3
 
-Features
+## ✨ Features
+- Basic webpage structure
+- Navigation and content sections
+- Simple and clean design
 
-- HTML webpage structure
-- Information and content sections
-- Lists and headings
+## 📚 What I Learned
+- HTML tags and elements
+- Webpage structure
+- Creating HTML files
+- Git and GitHub basics
 
-What I Learned
+## 🎯 Future Goals
+- Learn CSS in depth
+- Master JavaScript
+- Build responsive websites
 
-- Basic HTML tags
-- Page structure
-- Working with VS Code
-- Git and GitHub
-
-Author
-
+## 👤 Author
 Ayush Dubey
-
-Connect
-
-GitHub: https://github.com/ayushdubey2028-ux
